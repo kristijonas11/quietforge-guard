@@ -1,7 +1,9 @@
 'use strict';
 // USD per million tokens: [input, output, cacheWrite5m, cacheWrite1h, cacheRead]
-// Source: https://platform.claude.com/docs/en/about-claude/pricing (checked 2026-10-11)
+// Source: https://platform.claude.com/docs/en/about-claude/pricing (checked 2026-10-11; Fable/Mythos 5.2 added 2026-11-23 from launch coverage)
 const TABLE = [
+  ['fable-5-2', [8, 40, 10, 16, 0.2]],
+  ['mythos-5-2', [8, 40, 10, 16, 0.2]],
   ['fable-5-1', [10, 50, 12.5, 20, 0.25]],
   ['mythos-5-1', [10, 50, 12.5, 20, 0.25]],
   ['fable-5', [10, 50, 12.5, 20, 1]],

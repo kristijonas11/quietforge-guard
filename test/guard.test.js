@@ -19,6 +19,8 @@ const line = (id, model, usageObj, ts) => JSON.stringify({ type: 'assistant', ti
 
 test('pricing picks the most specific model', () => {
   assert.deepStrictEqual(ratesFor('claude-opus-5-5'), [4, 20, 5, 8, 0.2]);
+  assert.deepStrictEqual(ratesFor('claude-fable-5-2'), [8, 40, 10, 16, 0.2]);
+  assert.deepStrictEqual(ratesFor('claude-fable-5-1'), [10, 50, 12.5, 20, 0.25]);
   assert.deepStrictEqual(ratesFor('claude-opus-5'), [5, 25, 6.25, 10, 0.5]);
   assert.deepStrictEqual(ratesFor('claude-opus-4-1-20250805'), [15, 75, 18.75, 30, 1.5]);
   assert.deepStrictEqual(ratesFor('claude-sonnet-4-6'), [3, 15, 3.75, 6, 0.3]);
