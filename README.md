@@ -82,11 +82,7 @@ npx github:kristijonas11/quietforge-guard team *.json --by project --csv > team-
 
 Quietforge Guard is free for individuals, and the team features are free for teams of up to 3 people.
 
-Teams of **4 or more** using `export` / `team` need a Team license: **$49 per seat per year**. Your receipt is your license. Stripe handles VAT and sales tax.
-
-**Buy a Team license:** checkout opens in the next few days. Until then, team features are free for everyone.
-
-Every license funds development of independent tooling. Thank you.
+**Right now the team features are free for teams of every size.** There is no checkout, and you don't need to buy anything. If paid Team licenses ever open, this page will say so first, and existing installs will keep working.
 
 ## How it works
 
@@ -99,7 +95,7 @@ Claude Code writes every session to `~/.claude/projects/**/*.jsonl`. Guard runs 
 
 If anything goes wrong inside Guard, it fails open, so it will never break your session.
 
-**About the numbers:** they are API-equivalent estimates from local logs. If you're on a Pro or Max subscription, they show what your usage *would* cost on the API. That's a useful way to spot runaway sessions, but it isn't your bill. Model prices are in [`lib/pricing.js`](plugins/quietforge-guard/lib/pricing.js) (checked October 2026). PRs welcome when Anthropic changes prices.
+**About the numbers:** they are API-equivalent estimates from local logs. If you're on a Pro or Max subscription, they show what your usage *would* cost on the API. That's a useful way to spot runaway sessions, but it isn't your bill. Model prices are in [`lib/pricing.js`](plugins/quietforge-guard/lib/pricing.js) (checked against the official pricing page December 2026). PRs welcome when Anthropic changes prices.
 
 ## License
 
